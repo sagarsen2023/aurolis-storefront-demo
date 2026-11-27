@@ -1,0 +1,18 @@
+{
+  "auth": {
+    "type": "inherit"
+  },
+  "description": "",
+  "graphql": {
+    "operationName": "",
+    "query": "query Countries { countries(filter: { continent: { eq: \"EU\" } }) { code name emoji capital } }",
+    "variables": ""
+  },
+  "headers": [],
+  "id": "482046f8-9b5d-41e7-bb45-c6a68e0e021b",
+  "name": "Countries",
+  "params": [],
+  "protocol": "graphql",
+  "seq": 2000,
+  "url": "https://countries.trevorblades.com/"
+}

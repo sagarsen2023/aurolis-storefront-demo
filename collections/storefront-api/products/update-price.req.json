@@ -1,0 +1,18 @@
+{
+  "auth": {
+    "type": "inherit"
+  },
+  "body": {
+    "mode": "json",
+    "raw": "{\n  \"price\": 11.99\n}"
+  },
+  "description": "",
+  "headers": [],
+  "id": "e1c8a82f-fba5-4992-b668-6f7acb79992d",
+  "method": "PATCH",
+  "name": "Update price",
+  "params": [],
+  "protocol": "http",
+  "seq": 4000,
+  "url": "https://dummyjson.com/products/1"
+}

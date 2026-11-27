@@ -1,0 +1,23 @@
+{
+  "auth": {
+    "type": "inherit"
+  },
+  "body": {
+    "mode": "none"
+  },
+  "description": "Returns a **page of products**.\n\nUse `limit` and `skip` to page through the catalog.",
+  "headers": [],
+  "id": "f1985388-6977-4001-9642-92dd1b27703a",
+  "method": "GET",
+  "name": "List products",
+  "params": [
+    {
+      "enabled": true,
+      "key": "limit",
+      "value": "5"
+    }
+  ],
+  "protocol": "http",
+  "seq": 1000,
+  "url": "{{baseUrl}}/products"
+}

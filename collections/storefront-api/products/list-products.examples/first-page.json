@@ -1,0 +1,104 @@
+{
+  "body": "{\n  \"products\": [\n    {\n      \"id\": 1,\n      \"title\": \"Essence Mascara Lash Princess\",\n      \"description\": \"The Essence Mascara Lash Princess is a popular mascara known for its volumizing and lengthening effects. Achieve dramatic lashes with this long-lasting and cruelty-free formula.\",\n      \"category\": \"beauty\",\n      \"price\": 9.99,\n      \"discountPercentage\": 10.48,\n      \"rating\": 2.56,\n      \"stock\": 99,\n      \"tags\": [\n        \"beauty\",\n        \"mascara\"\n      ],\n      \"brand\": \"Essence\",\n      \"sku\": \"BEA-ESS-ESS-001\",\n      \"weight\": 4,\n      \"dimensions\": {\n        \"width\": 15.14,\n        \"height\": 13.08,\n        \"depth\": 22.99\n      },\n      \"warrantyInformation\": \"1 week warranty\",\n      \"shippingInformation\": \"Ships in 3-5 business days\",\n      \"availabilityStatus\": \"In Stock\",\n      \"reviews\": [\n        {\n          \"rating\": 3,\n          \"comment\": \"Would not recommend!\",\n          \"date\": \"2025-04-30T09:41:02.053Z\",\n          \"reviewerName\": \"Eleanor Collins\",\n          \"reviewerEmail\": \"eleanor.collins@x.dummyjson.com\"\n        },\n        {\n          \"rating\": 4,\n          \"comment\": \"Very satisfied!\",\n          \"date\": \"2025-04-30T09:41:02.053Z\",\n          \"reviewerName\": \"Lucas Gordon\",\n          \"reviewerEmail\": \"lucas.gordon@x.dummyjson.com\"\n        },\n        {\n          \"rating\": 5,\n          \"comment\": \"Highly impressed!\",\n          \"date\": \"2025-04-30T09:41:02.053Z\",\n          \"reviewerName\": \"Eleanor Collins\",\n          \"reviewerEmail\": \"eleanor.collins@x.dummyjson.com\"\n        }\n      ],\n      \"returnPolicy\": \"No return policy\",\n      \"minimumOrderQuantity\": 48,\n      \"meta\": {\n        \"createdAt\": \"2025-10-09T14:47:01.588Z\",\n        \"updatedAt\": \"2026-05-23T11:27:41.868Z\",\n        \"barcode\": \"5784719087687\",\n        \"qrCode\": \"https://cdn.dummyjson.com/public/qr-code.png\"\n      },\n      \"images\": [\n        \"https://cdn.dummyjson.com/product-images/beauty/essence-mascara-lash-princess/1.webp\"\n      ],\n      \"thumbnail\": \"https://cdn.dummyjson.com/product-images/beauty/essence-mascara-lash-princess/thumbnail.webp\"\n    },\n    {\n      \"id\": 2,\n      \"title\": \"Eyeshadow Palette with Mirror\",\n      \"description\": \"The Eyeshadow Palette with Mirror offers a versatile range of eyeshadow shades for creating stunning eye looks. With a built-in mirror, it's convenient for on-the-go makeup application.\",\n      \"category\": \"beauty\",\n      \"price\": 19.99,\n      \"discountPercentage\": 18.19,\n      \"rating\": 2.86,\n      \"stock\": 34,\n      \"tags\": [\n        \"beauty\",\n        \"eyeshadow\"\n      ],\n      \"brand\": \"Glamour Beauty\",\n      \"sku\": \"BEA-GLA-EYE-002\",\n      \"weight\": 9,\n      \"dimensions\": {\n        \"width\": 9.26,\n        \"height\": 22.47,\n        \"depth\": 27.67\n      },\n      \"warrantyInformation\": \"1 year warranty\",\n      \"shippingInformation\": \"Ships in 2 weeks\",\n      \"availabilityStatus\": \"In Stock\",\n      \"reviews\": [\n        {\n          \"rating\": 5,\n          \"comment\": \"Great product!\",\n          \"date\": \"2025-04-30T09:41:02.053Z\",\n          \"reviewerName\": \"Savannah Gomez\",\n          \"reviewerEmail\": \"savannah.gomez@x.dummyjson.com\"\n        },\n        {\n          \"rating\": 4,\n          \"comment\": \"Awesome product!\",\n          \"date\": \"2025-04-30T09:41:02.053Z\",\n          \"reviewerName\": \"Christian Perez\",\n          \"reviewerEmail\": \"christian.perez@x.dummyjson.com\"\n        },\n        {\n          \"rating\": 1,\n          \"comment\": \"Poor quality!\",\n          \"date\": \"2025-04-30T09:41:02.053Z\",\n          \"reviewerName\": \"Nicholas Bailey\",\n          \"reviewerEmail\": \"nicholas.bailey@x.dummyjson.com\"\n        }\n      ],\n      \"returnPolicy\": \"7 days return policy\",\n      \"minimumOrderQuantity\": 20,\n      \"meta\": {\n        \"createdAt\": \"2024-12-03T11:29:45.706Z\",\n        \"updatedAt\": \"2025-08-24T16:52:47.806Z\",\n        \"barcode\": \"9170275171413\",\n        \"qrCode\": \"https://cdn.dummyjson.com/public/qr-code.png\"\n      },\n      \"images\": [\n        \"https://cdn.dummyjson.com/product-images/beauty/eyeshadow-palette-with-mirror/1.webp\"\n      ],\n      \"thumbnail\": \"https://cdn.dummyjson.com/product-images/beauty/eyeshadow-palette-with-mirror/thumbnail.webp\"\n    },\n    {\n      \"id\": 3,\n      \"title\": \"Powder Canister\",\n      \"description\": \"The Powder Canister is a finely milled setting powder designed to set makeup and control shine. With a lightweight and translucent formula, it provides a smooth and matte finish.\",\n      \"category\": \"beauty\",\n      \"price\": 14.99,\n      \"discountPercentage\": 9.84,\n      \"rating\": 4.64,\n      \"stock\": 89,\n      \"tags\": [\n        \"beauty\",\n        \"face powder\"\n      ],\n      \"brand\": \"Velvet Touch\",\n      \"sku\": \"BEA-VEL-POW-003\",\n      \"weight\": 8,\n      \"dimensions\": {\n        \"width\": 29.27,\n        \"height\": 27.93,\n        \"depth\": 20.59\n      },\n      \"warrantyInformation\": \"3 months warranty\",\n      \"shippingInformation\": \"Ships in 1-2 business days\",\n      \"availabilityStatus\": \"In Stock\",\n      \"reviews\": [\n        {\n          \"rating\": 4,\n          \"comment\": \"Would buy again!\",\n          \"date\": \"2025-04-30T09:41:02.053Z\",\n          \"reviewerName\": \"Alexander Jones\",\n          \"reviewerEmail\": \"alexander.jones@x.dummyjson.com\"\n        },\n        {\n          \"rating\": 5,\n          \"comment\": \"Highly impressed!\",\n          \"date\": \"2025-04-30T09:41:02.053Z\",\n          \"reviewerName\": \"Elijah Cruz\",\n          \"reviewerEmail\": \"elijah.cruz@x.dummyjson.com\"\n        },\n        {\n          \"rating\": 1,\n          \"comment\": \"Very dissatisfied!\",\n          \"date\": \"2025-04-30T09:41:02.053Z\",\n          \"reviewerName\": \"Avery Perez\",\n          \"reviewerEmail\": \"avery.perez@x.dummyjson.com\"\n        }\n      ],\n      \"returnPolicy\": \"No return policy\",\n      \"minimumOrderQuantity\": 22,\n      \"meta\": {\n        \"createdAt\": \"2025-01-08T18:30:12.844Z\",\n        \"updatedAt\": \"2025-11-26T14:49:26.980Z\",\n        \"barcode\": \"8418883906837\",\n        \"qrCode\": \"https://cdn.dummyjson.com/public/qr-code.png\"\n      },\n      \"images\": [\n        \"https://cdn.dummyjson.com/product-images/beauty/powder-canister/1.webp\"\n      ],\n      \"thumbnail\": \"https://cdn.dummyjson.com/product-images/beauty/powder-canister/thumbnail.webp\"\n    },\n    {\n      \"id\": 4,\n      \"title\": \"Red Lipstick\",\n      \"description\": \"The Red Lipstick is a classic and bold choice for adding a pop of color to your lips. With a creamy and pigmented formula, it provides a vibrant and long-lasting finish.\",\n      \"category\": \"beauty\",\n      \"price\": 12.99,\n      \"discountPercentage\": 12.16,\n      \"rating\": 4.36,\n      \"stock\": 91,\n      \"tags\": [\n        \"beauty\",\n        \"lipstick\"\n      ],\n      \"brand\": \"Chic Cosmetics\",\n      \"sku\": \"BEA-CHI-LIP-004\",\n      \"weight\": 1,\n      \"dimensions\": {\n        \"width\": 18.11,\n        \"height\": 28.38,\n        \"depth\": 22.17\n      },\n      \"warrantyInformation\": \"3 year warranty\",\n      \"shippingInformation\": \"Ships in 1 week\",\n      \"availabilityStatus\": \"In Stock\",\n      \"reviews\": [\n        {\n          \"rating\": 4,\n          \"comment\": \"Great product!\",\n          \"date\": \"2025-04-30T09:41:02.053Z\",\n          \"reviewerName\": \"Liam Garcia\",\n          \"reviewerEmail\": \"liam.garcia@x.dummyjson.com\"\n        },\n        {\n          \"rating\": 5,\n          \"comment\": \"Great product!\",\n          \"date\": \"2025-04-30T09:41:02.053Z\",\n          \"reviewerName\": \"Ruby Andrews\",\n          \"reviewerEmail\": \"ruby.andrews@x.dummyjson.com\"\n        },\n        {\n          \"rating\": 5,\n          \"comment\": \"Would buy again!\",\n          \"date\": \"2025-04-30T09:41:02.053Z\",\n          \"reviewerName\": \"Clara Berry\",\n          \"reviewerEmail\": \"clara.berry@x.dummyjson.com\"\n        }\n      ],\n      \"returnPolicy\": \"7 days return policy\",\n      \"minimumOrderQuantity\": 40,\n      \"meta\": {\n        \"createdAt\": \"2025-11-22T23:28:00.911Z\",\n        \"updatedAt\": \"2026-01-26T01:31:40.721Z\",\n        \"barcode\": \"9467746727219\",\n        \"qrCode\": \"https://cdn.dummyjson.com/public/qr-code.png\"\n      },\n      \"images\": [\n        \"https://cdn.dummyjson.com/product-images/beauty/red-lipstick/1.webp\"\n      ],\n      \"thumbnail\": \"https://cdn.dummyjson.com/product-images/beauty/red-lipstick/thumbnail.webp\"\n    },\n    {\n      \"id\": 5,\n      \"title\": \"Red Nail Polish\",\n      \"description\": \"The Red Nail Polish offers a rich and glossy red hue for vibrant and polished nails. With a quick-drying formula, it provides a salon-quality finish at home.\",\n      \"category\": \"beauty\",\n      \"price\": 8.99,\n      \"discountPercentage\": 11.44,\n      \"rating\": 4.32,\n      \"stock\": 79,\n      \"tags\": [\n        \"beauty\",\n        \"nail polish\"\n      ],\n      \"brand\": \"Nail Couture\",\n      \"sku\": \"BEA-NAI-NAI-005\",\n      \"weight\": 8,\n      \"dimensions\": {\n        \"width\": 21.63,\n        \"height\": 16.48,\n        \"depth\": 29.84\n      },\n      \"warrantyInformation\": \"1 month warranty\",\n      \"shippingInformation\": \"Ships overnight\",\n      \"availabilityStatus\": \"In Stock\",\n      \"reviews\": [\n        {\n          \"rating\": 2,\n          \"comment\": \"Poor quality!\",\n          \"date\": \"2025-04-30T09:41:02.053Z\",\n          \"reviewerName\": \"Benjamin Wilson\",\n          \"reviewerEmail\": \"benjamin.wilson@x.dummyjson.com\"\n        },\n        {\n          \"rating\": 5,\n          \"comment\": \"Great product!\",\n          \"date\": \"2025-04-30T09:41:02.053Z\",\n          \"reviewerName\": \"Liam Smith\",\n          \"reviewerEmail\": \"liam.smith@x.dummyjson.com\"\n        },\n        {\n          \"rating\": 1,\n          \"comment\": \"Very unhappy with my purchase!\",\n          \"date\": \"2025-04-30T09:41:02.053Z\",\n          \"reviewerName\": \"Clara Berry\",\n          \"reviewerEmail\": \"clara.berry@x.dummyjson.com\"\n        }\n      ],\n      \"returnPolicy\": \"No return policy\",\n      \"minimumOrderQuantity\": 22,\n      \"meta\": {\n        \"createdAt\": \"2025-10-03T07:39:53.470Z\",\n        \"updatedAt\": \"2026-04-24T00:21:44.635Z\",\n        \"barcode\": \"4063010628104\",\n        \"qrCode\": \"https://cdn.dummyjson.com/public/qr-code.png\"\n      },\n      \"images\": [\n        \"https://cdn.dummyjson.com/product-images/beauty/red-nail-polish/1.webp\"\n      ],\n      \"thumbnail\": \"https://cdn.dummyjson.com/product-images/beauty/red-nail-polish/thumbnail.webp\"\n    }\n  ],\n  \"total\": 194,\n  \"skip\": 0,\n  \"limit\": 5\n}",
+  "headers": [
+    {
+      "enabled": true,
+      "key": "access-control-allow-credentials",
+      "value": "true"
+    },
+    {
+      "enabled": true,
+      "key": "cf-cache-status",
+      "value": "DYNAMIC"
+    },
+    {
+      "enabled": true,
+      "key": "cf-ray",
+      "value": "a610ccf89de03dad-SIN"
+    },
+    {
+      "enabled": true,
+      "key": "content-type",
+      "value": "application/json; charset=utf-8"
+    },
+    {
+      "enabled": true,
+      "key": "date",
+      "value": "Fri, 27 Nov 2026 11:30:24 GMT"
+    },
+    {
+      "enabled": true,
+      "key": "etag",
+      "value": "W/\"1cf6-agDAibd7HrmB27QuB7R1PM4ue8A\""
+    },
+    {
+      "enabled": true,
+      "key": "nel",
+      "value": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}"
+    },
+    {
+      "enabled": true,
+      "key": "report-to",
+      "value": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=5yLvUZjMv%2BUsEA8FhNf1%2BYRw6tXcp0RivMVNbEr4ngSmyH4PzreqhbF0FliynIRmQl%2BVlxfSAkfFIyfmdA30rlnbgjjz43fqLv6xscfbhfR80U2t3OyBniqX1Wi5nqZFS5IDehtPAyODjhSs\"}]}"
+    },
+    {
+      "enabled": true,
+      "key": "server",
+      "value": "cloudflare"
+    },
+    {
+      "enabled": true,
+      "key": "strict-transport-security",
+      "value": "max-age=15552000; includeSubDomains"
+    },
+    {
+      "enabled": true,
+      "key": "vary",
+      "value": "Origin, Accept-Encoding"
+    },
+    {
+      "enabled": true,
+      "key": "x-content-type-options",
+      "value": "nosniff"
+    },
+    {
+      "enabled": true,
+      "key": "x-dns-prefetch-control",
+      "value": "off"
+    },
+    {
+      "enabled": true,
+      "key": "x-download-options",
+      "value": "noopen"
+    },
+    {
+      "enabled": true,
+      "key": "x-frame-options",
+      "value": "SAMEORIGIN"
+    },
+    {
+      "enabled": true,
+      "key": "x-ratelimit-limit",
+      "value": "100"
+    },
+    {
+      "enabled": true,
+      "key": "x-ratelimit-remaining",
+      "value": "99"
+    },
+    {
+      "enabled": true,
+      "key": "x-ratelimit-reset",
+      "value": "1795779031"
+    },
+    {
+      "enabled": true,
+      "key": "x-xss-protection",
+      "value": "1; mode=block"
+    }
+  ],
+  "id": "29ed6d58-2f29-4230-8b68-a50caa94d71c",
+  "name": "First page",
+  "seq": 1000,
+  "status": 200
+}
