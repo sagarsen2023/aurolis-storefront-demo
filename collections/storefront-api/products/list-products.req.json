@@ -14,7 +14,7 @@
     {
       "enabled": true,
       "key": "limit",
-      "value": "5"
+      "value": "10"
     }
   ],
   "protocol": "http",
